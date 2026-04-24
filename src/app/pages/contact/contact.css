@@ -1,0 +1,20 @@
+.contact{
+  width:300px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  padding:50px;
+}
+
+input,textarea{
+  padding:10px;
+}
+
+button{
+  background:#10b981;
+  color:white;
+  padding:10px;
+  border:none;
+  cursor:pointer;
+}

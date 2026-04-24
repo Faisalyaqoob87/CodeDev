@@ -1,0 +1,51 @@
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:10px 25px;
+  background:#966190;
+}
+
+.logo{
+  font-size:15px;
+  font-weight:bold;
+    display: flex;
+  flex-direction: column;   /* 👈 important */
+  align-items: center; 
+}
+
+ul{
+  display:flex;
+  gap:20px;
+  list-style:none;
+}
+
+a{
+  color:#0f172a;
+  font-size: 20px;
+}
+.service-icon {
+  width: 70px;
+  height: 70px;
+
+}
+
+button {
+  padding: 12px 28px;
+  border-radius: 30px;
+  background: #0f172a;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+
+
+
+

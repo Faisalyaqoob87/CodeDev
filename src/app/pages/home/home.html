@@ -1,0 +1,264 @@
+<section id="home" class="hero">
+  <h1>We Build Modern Software Solutions</h1>
+  <p>CodeDev - Web, Mobile & AI Development Company</p>
+  <button>Get Started</button>
+</section>
+
+<!-- SERVICES TOP -->
+<section class="services">
+  <div class="card reveal">
+    <img src="assets/images/app-development.png" class="service-icon">
+    <h3>Web Development</h3>
+  </div>
+
+  <div class="card reveal">
+    <img src="assets/images/coding.png" class="service-icon">
+    <h3>Mobile Apps</h3>
+  </div>
+
+  <div class="card reveal">
+    <img src="assets/images/microchip.png" class="service-icon">
+    <h3>AI Solutions</h3>
+  </div>
+</section>
+
+<!-- STEPS -->
+<section class="steps-section">
+  <h2>Steps We Follow to Convert your Software Dreams into Reality</h2>
+
+  <div class="steps-box">
+
+    <div class="step-card reveal">
+      <h3>Design</h3>
+      <p>High-quality UI/UX design with iterative process.</p>
+    </div>
+
+    <div class="step-card reveal">
+      <h3>Development</h3>
+      <p>Fast and scalable development cycles.</p>
+    </div>
+
+    <div class="step-card reveal">
+      <h3>Testing</h3>
+      <p>Multiple testing phases for best performance.</p>
+    </div>
+
+    <div class="step-card reveal">
+      <h3>Delivery</h3>
+      <p>On-time delivery with high quality standards.</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+<section id="technologies" class="tech-slider">
+
+  <h2>Technologies We Use</h2>
+
+  <div class="slider-wrapper">
+    <div class="slider-track">
+
+      <div class="slide" *ngFor="let tech of technologies">
+        <img [src]="tech.icon" alt="">
+        <p>{{tech.name}}</p>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+
+<!-- SERVICES GRID -->
+<section id="services" class="services-section">
+  <h2>CodeDev is More than an Ordinary IT Company</h2>
+
+  <div class="services-box">
+
+    <div class="service-card reveal">
+      <img src="assets/images/microchip.png" class="service-icon">
+      <h3>AI / ML</h3>
+    </div>
+
+    <div class="service-card reveal">
+      <img src="assets/images/server.png" class="service-icon">
+      <h3>Cloud Computing</h3>
+    </div>
+
+    <div class="service-card reveal">
+      <img src="assets/images/cyber-security.png" class="service-icon">
+      <h3>Cyber Security</h3>
+    </div>
+
+    <div class="service-card reveal">
+      <img src="assets/images/data-analysis.png" class="service-icon">
+      <h3>Data Science</h3>
+    </div>
+
+    <div class="service-card reveal">
+      <img src="assets/images/agent.png" class="service-icon">
+      <h3>Salesforce</h3>
+    </div>
+
+    <div class="service-card reveal">
+      <img src="assets/images/app-development.png" class="service-icon">
+      <h3>Mobile Apps</h3>
+    </div>
+
+    <div class="service-card reveal">
+      <img src="assets/images/coding.png" class="service-icon">
+      <h3>Web Development</h3>
+    </div>
+
+    <div class="service-card reveal">
+      <img src="assets/images/program.png" class="service-icon">
+      <h3>Quality Assurance</h3>
+    </div>
+
+    <div class="service-card reveal">
+      <img src="assets/images/social-media.png" class="service-icon">
+      <h3>Digital Marketing</h3>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="hero-section">
+  <div class="container">
+
+    <div class="steps-section">
+      <h1>Link Your Business with the Future of IT</h1>
+
+      <p>
+        CodeDev is the powerhouse of IT that is rooted deep inside multiple industries,
+        specifically healthcare, education, and artificial intelligence.
+        We solve business challenges with cloud-based systems, AI and ML solutions.
+      </p>
+
+      <div class="features">
+
+        <div class="card reveal">
+          <h3>Your Growth Partner</h3>
+          <p>We help you stand out with smart digital solutions.</p>
+        </div>
+
+        <div class="card reveal">
+          <h3>Smart Solutions</h3>
+          <p>We provide scalable and efficient IT systems.</p>
+        </div>
+
+        <div class="card reveal">
+          <h3>Innovation</h3>
+          <p>We bring modern technologies into your business.</p>
+        </div>
+
+        <div class="card reveal">
+          <h3>Reliable Support</h3>
+          <p>We ensure long-term technical support.</p>
+        </div>
+
+        <div class="card reveal">
+          <h3>Balanced Cost & Quality</h3>
+          <p>Enterprise solutions at fair pricing.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SLIDER -->
+<section class="fit-section">
+  <h2>We Are Perfect Fit for You If...</h2>
+
+  <div class="slider-container">
+
+    <button class="nav prev" (click)="prev()">&#10094;</button>
+
+    <div class="slider">
+      <div 
+        class="card-track"
+        [style.transform]="'translateX(-' + (currentIndex * 100) + '%)'"
+      >
+
+        <div class="fit-card" *ngFor="let card of cards">
+          <img [src]="card.img" class="service-icon">
+          <h3>{{card.title}}</h3>
+          <p>{{card.desc}}</p>
+        </div>
+
+      </div>
+    </div>
+
+    <button class="nav next" (click)="next()">&#10095;</button>
+
+  </div>
+</section>
+
+<!-- CONFIRM -->
+<section  class="confirm-section">
+  <h2>CodeDev Confirms</h2>
+
+  <div class="confirm-box">
+
+    <div class="confirm-card reveal">
+      <img src="assets/images/dialog.png" class="service-icon">
+      <h3>Swift Project Management</h3>
+      <p>Dedicated managers available 24/7.</p>
+    </div>
+
+    <div class="confirm-card reveal">
+      <img src="assets/images/report.png" class="service-icon">
+      <h3>Sustainable Outcomes</h3>
+      <p>Long-term growth and performance.</p>
+    </div>
+
+    <div class="confirm-card reveal">
+      <img src="assets/images/cooperation.png" class="service-icon">
+      <h3>Long-term Relationships</h3>
+      <p>We grow together with your business.</p>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section id="contact" class="contact-section">
+  <h2>Contact Us</h2>
+
+  <form (submit)="sendWhatsApp($event)">
+
+    <div class="form-row">
+      <input type="text" placeholder="First Name" [(ngModel)]="form.firstName" name="firstName" required>
+      <input type="text" placeholder="Last Name" [(ngModel)]="form.lastName" name="lastName" required>
+    </div>
+
+    <div class="form-row">
+      <input type="text" placeholder="Phone Number" [(ngModel)]="form.phone" name="phone" required>
+      <select [(ngModel)]="form.service" name="service" required>
+        <option value="">Select Service</option>
+        <option>Web Development</option>
+        <option>Mobile App</option>
+        <option>AI Solutions</option>
+        <option>Cloud</option>
+        <option>Cyber Security</option>
+      </select>
+    </div>
+
+    <textarea placeholder="Message" [(ngModel)]="form.description" name="description"></textarea>
+
+    <button type="submit">Send via WhatsApp</button>
+
+  </form>
+</section>
