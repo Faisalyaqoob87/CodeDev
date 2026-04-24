@@ -26,12 +26,12 @@ jobs:
         run: npm ci
 
       - name: Build Angular App
-        run: npm run build -- --configuration production --base-href ./
+        run: npm run build -- --configuration production --base-href ./dist/code-dev-CodeDev/
 
       - name: Upload Artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist/dpcleantechnicalservices/browser
+          path: dist/code-dev-website/browser
 
   deploy:
     needs: build
